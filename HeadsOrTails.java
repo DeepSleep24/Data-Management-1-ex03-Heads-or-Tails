@@ -2,6 +2,7 @@
  * 課題3
  * VCS Version Control System
  * HeadsOrTails.java
+ * Victory message added
  * 2026年06月28日
  * 境田邦夫
  * s1330230
@@ -28,5 +29,10 @@ public class HeadsOrTails {
 		}
 
 		System.out.println("Heads: " + headsCount + ", Tails: " + tailsCount);
+		if (headsCount >= 2) {
+			System.out.println("You won");
+		} else {
+			System.out.println("You lost");
+		}
     }
 }
