@@ -3,17 +3,23 @@
  * VCS Version Control System
  * HeadsOrTails.java
  * 2026年06月28日
+ * User name added
  * 境田邦夫
  * s1330230
 */
 
 import java.util.Random;
+import java.util.Scanner;
 
 public class HeadsOrTails {
     public void main(String[] args) {
 		int headsCount = 0;
 		int tailsCount = 0;
 		Random rand = new Random();
+
+		Scanner scanner = new Scanner(System.in);
+		String userName = scanner.nextLine();
+		System.out.println("Hello, " + userName + "!");
 
 		System.out.println("Tossing a coin...");
 
